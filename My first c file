@@ -1,4 +1,4 @@
-#include<stdio.h>
+#include <stdio.h>
 int main(){
-printf("welcome to world of c");
+printf("welcome to the world of c");
 return 0;}
